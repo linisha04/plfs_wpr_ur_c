@@ -1,0 +1,298 @@
+fiscal_year,year,month,month_numeric,state,gender,sector,age_group,unemployment_rate,worker_population_ratio,labor_force_participation_rate,unit,released_on,updated_on,data_source
+2025-26,2025,April,4,All India,female,rural,15 years and above,3.9,36.8,38.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,female,rural,15 years and above,4.0,35.9,37.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,female,rural,15 years and above,3.6,38.6,40.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,female,rural,15 years and above,3.9,35.5,36.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,female,rural,15 years and above,4.4,33.6,35.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,female,rural,15 years and above,4.7,35.2,36.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,female,rural,15 years and above,3.4,38.4,39.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,female,rural,15 years and above,4.0,36.9,38.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,female,rural,15 years and above,4.3,36.3,37.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,female,rural,15-29 years,10.7,21.2,23.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,female,rural,15-29 years,14.3,18.3,21.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,female,rural,15-29 years,12.7,20.2,23.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,female,rural,15-29 years,13.0,18.3,21.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,female,rural,15-29 years,13.7,17.7,20.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,female,rural,15-29 years,13.0,19.9,22.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,female,rural,15-29 years,12.5,20.4,23.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,female,rural,15-29 years,13.2,19.4,22.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,female,rural,15-29 years,14.1,18.7,21.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,female,rural,all,3.8,27.7,28.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,female,rural,all,4.0,26.9,28.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,female,rural,all,3.6,29.2,30.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,female,rural,all,3.9,26.6,27.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,female,rural,all,4.4,25.3,26.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,female,rural,all,4.7,26.5,27.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,female,rural,all,3.4,29.0,30.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,female,rural,all,4.0,27.7,28.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,female,rural,all,4.3,27.2,28.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,female,rural + urban,15 years and above,5.0,32.5,34.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,female,rural + urban,15 years and above,5.2,32.0,33.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,female,rural + urban,15 years and above,4.9,33.6,35.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,female,rural + urban,15 years and above,5.1,31.6,33.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,female,rural + urban,15 years and above,5.6,30.2,32.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,female,rural + urban,15 years and above,5.8,31.3,33.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,female,rural + urban,15 years and above,4.8,33.4,35.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,female,rural + urban,15 years and above,5.4,32.4,34.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,female,rural + urban,15 years and above,5.5,32.3,34.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,female,rural + urban,15-29 years,14.4,19.8,23.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,female,rural + urban,15-29 years,17.8,17.6,21.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,female,rural + urban,15-29 years,16.3,18.9,22.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,female,rural + urban,15-29 years,16.7,17.6,21.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,female,rural + urban,15-29 years,17.4,17.0,20.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,female,rural + urban,15-29 years,16.3,18.8,22.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,female,rural + urban,15-29 years,16.3,18.9,22.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,female,rural + urban,15-29 years,17.1,18.4,22.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,female,rural + urban,15-29 years,17.8,17.9,21.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,female,rural + urban,all,5.0,24.9,26.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,female,rural + urban,all,5.3,24.5,25.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,female,rural + urban,all,4.9,25.9,27.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,female,rural + urban,all,5.1,24.2,25.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,female,rural + urban,all,5.6,23.2,24.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,female,rural + urban,all,5.7,24.0,25.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,female,rural + urban,all,4.8,25.7,27.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,female,rural + urban,all,5.4,24.8,26.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,female,rural + urban,all,5.5,24.7,26.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,female,urban,15 years and above,8.7,23.5,25.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,female,urban,15 years and above,8.9,23.8,26.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,female,urban,15 years and above,9.1,23.0,25.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,female,urban,15 years and above,8.7,23.5,25.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,female,urban,15 years and above,9.1,22.9,25.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,female,urban,15 years and above,9.1,23.0,25.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,female,urban,15 years and above,9.3,23.1,25.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,female,urban,15 years and above,9.7,22.9,25.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,female,urban,15 years and above,9.3,23.7,26.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,female,urban,15-29 years,23.7,16.4,21.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,female,urban,15-29 years,25.7,16.0,21.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,female,urban,15-29 years,24.9,15.9,21.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,female,urban,15-29 years,25.1,15.9,21.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,female,urban,15-29 years,25.8,15.3,20.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,female,urban,15-29 years,24.4,16.1,21.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,female,urban,15-29 years,25.7,15.7,21.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,female,urban,15-29 years,26.3,16.0,21.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,female,urban,15-29 years,26.4,16.0,21.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,female,urban,all,8.7,18.7,20.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,female,urban,all,9.0,19.1,21.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,female,urban,all,9.1,18.5,20.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,female,urban,all,8.7,18.9,20.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,female,urban,all,9.1,18.3,20.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,female,urban,all,9.1,18.3,20.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,female,urban,all,9.3,18.6,20.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,female,urban,all,9.7,18.4,20.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,female,urban,all,9.3,19.0,20.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,male,rural,15 years and above,4.9,75.1,79.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,male,rural,15 years and above,4.5,74.4,77.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,male,rural,15 years and above,4.1,76.0,79.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,male,rural,15 years and above,4.6,74.5,78.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,male,rural,15 years and above,5.1,74.1,78.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,male,rural,15 years and above,5.3,74.2,78.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,male,rural,15 years and above,4.1,75.4,78.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,male,rural,15 years and above,4.6,74.8,78.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,male,rural,15 years and above,4.7,74.4,78.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,male,rural,15-29 years,13.0,55.3,63.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,male,rural,15-29 years,12.6,53.4,61.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,male,rural,15-29 years,12.6,54.8,62.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,male,rural,15-29 years,13.0,53.7,61.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,male,rural,15-29 years,13.8,53.5,62.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,male,rural,15-29 years,14.0,54.3,63.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,male,rural,15-29 years,12.4,54.3,62.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,male,rural,15-29 years,13.2,53.6,61.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,male,rural,15-29 years,13.0,53.1,61.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,male,rural,all,4.9,54.7,57.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,male,rural,all,4.5,53.7,56.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,male,rural,all,4.1,55.4,57.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,male,rural,all,4.6,54.1,56.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,male,rural,all,5.1,54.0,56.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,male,rural,all,5.3,53.9,57.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,male,rural,all,4.1,54.8,57.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,male,rural,all,4.6,54.2,56.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,male,rural,all,4.7,53.9,56.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,male,rural + urban,15 years and above,5.2,73.7,77.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,male,rural + urban,15 years and above,5.0,73.2,77.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,male,rural + urban,15 years and above,4.7,74.1,77.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,male,rural + urban,15 years and above,5.3,73.0,77.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,male,rural + urban,15 years and above,5.6,72.8,77.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,male,rural + urban,15 years and above,5.6,72.9,77.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,male,rural + urban,15 years and above,4.6,73.9,77.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,male,rural + urban,15 years and above,5.1,73.4,77.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,male,rural + urban,15 years and above,5.1,73.2,77.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,male,rural + urban,15-29 years,13.6,53.6,62.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,male,rural + urban,15-29 years,13.5,52.5,60.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,male,rural + urban,15-29 years,13.7,53.1,61.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,male,rural + urban,15-29 years,14.3,52.1,60.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,male,rural + urban,15-29 years,14.7,52.0,61.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,male,rural + urban,15-29 years,14.5,52.6,61.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,male,rural + urban,15-29 years,13.4,52.9,61.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,male,rural + urban,15-29 years,14.0,52.5,61.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,male,rural + urban,15-29 years,13.9,52.2,60.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,male,rural + urban,all,5.2,54.8,57.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,male,rural + urban,all,5.0,54.3,57.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,male,rural + urban,all,4.7,55.4,58.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,male,rural + urban,all,5.3,54.3,57.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,male,rural + urban,all,5.6,54.2,57.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,male,rural + urban,all,5.6,54.2,57.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,male,rural + urban,all,4.6,55.1,57.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,male,rural + urban,all,5.1,54.7,57.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,male,rural + urban,all,5.1,54.5,57.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,male,urban,15 years and above,5.8,71.0,75.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,male,urban,15 years and above,5.9,70.9,75.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,male,urban,15 years and above,5.9,70.4,74.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,male,urban,15 years and above,6.6,70.1,75.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,male,urban,15 years and above,6.4,70.2,75.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,male,urban,15 years and above,6.2,70.5,75.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,male,urban,15 years and above,5.6,70.9,75.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,male,urban,15 years and above,6.1,70.8,75.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,male,urban,15 years and above,6.0,70.8,75.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,male,urban,15-29 years,15.0,50.2,59.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,male,urban,15-29 years,15.6,50.6,59.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,male,urban,15-29 years,15.8,49.9,59.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,male,urban,15-29 years,17.1,49.0,59.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,male,urban,15-29 years,16.6,49.1,58.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,male,urban,15-29 years,15.8,49.4,58.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,male,urban,15-29 years,15.3,50.1,59.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,male,urban,15-29 years,15.8,50.2,59.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,male,urban,15-29 years,16.0,50.3,59.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,male,urban,all,5.8,55.1,58.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,male,urban,all,5.9,55.7,59.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,male,urban,all,5.9,55.2,58.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,male,urban,all,6.7,54.8,58.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,male,urban,all,6.4,54.8,58.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,male,urban,all,6.2,54.9,58.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,male,urban,all,5.6,55.8,59.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,male,urban,all,6.1,55.6,59.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,male,urban,all,6.0,55.7,59.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,person,rural,15 years and above,4.5,55.4,58.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,person,rural,15 years and above,4.3,54.5,57.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,person,rural,15 years and above,3.9,56.7,59.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,person,rural,15 years and above,4.4,54.4,56.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,person,rural,15 years and above,4.9,53.3,56.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,person,rural,15 years and above,5.1,54.1,56.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,person,rural,15 years and above,3.9,56.3,58.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,person,rural,15 years and above,4.4,55.2,57.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,person,rural,15 years and above,4.6,54.8,57.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,person,rural,15-29 years,12.3,38.0,43.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,person,rural,15-29 years,13.0,35.5,40.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,person,rural,15-29 years,12.6,37.1,42.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,person,rural,15-29 years,13.0,35.8,41.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,person,rural,15-29 years,13.8,35.5,41.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,person,rural,15-29 years,13.7,36.8,42.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,person,rural,15-29 years,12.4,36.9,42.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,person,rural,15-29 years,13.2,36.2,41.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,person,rural,15-29 years,13.3,35.6,41.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,person,rural,all,4.5,41.0,42.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,person,rural,all,4.4,40.1,42.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,person,rural,all,3.9,42.1,43.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,person,rural,all,4.4,40.2,42.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,person,rural,all,4.9,39.5,41.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,person,rural,all,5.1,40.0,42.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,person,rural,all,3.9,41.7,43.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,person,rural,all,4.4,40.7,42.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,person,rural,all,4.6,40.4,42.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,person,rural + urban,15 years and above,5.1,52.8,55.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,person,rural + urban,15 years and above,5.1,52.2,55.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,person,rural + urban,15 years and above,4.8,53.4,56.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,person,rural + urban,15 years and above,5.2,52.0,54.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,person,rural + urban,15 years and above,5.6,51.2,54.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,person,rural + urban,15 years and above,5.6,51.7,54.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,person,rural + urban,15 years and above,4.7,53.2,55.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,person,rural + urban,15 years and above,5.2,52.5,55.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,person,rural + urban,15 years and above,5.2,52.4,55.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,person,rural + urban,15-29 years,13.8,36.8,42.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,person,rural + urban,15-29 years,14.6,35.1,41.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,person,rural + urban,15-29 years,14.4,35.9,42.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,person,rural + urban,15-29 years,14.9,35.1,41.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,person,rural + urban,15-29 years,15.3,34.7,41.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,person,rural + urban,15-29 years,15.0,35.8,42.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,person,rural + urban,15-29 years,14.1,35.9,41.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,person,rural + urban,15-29 years,14.9,35.4,41.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,person,rural + urban,15-29 years,15.0,35.1,41.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,person,rural + urban,all,5.1,39.8,42.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,person,rural + urban,all,5.1,39.4,41.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,person,rural + urban,all,4.8,40.5,42.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,person,rural + urban,all,5.2,39.2,41.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,person,rural + urban,all,5.6,38.7,41.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,person,rural + urban,all,5.6,39.0,41.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,person,rural + urban,all,4.7,40.4,42.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,person,rural + urban,all,5.2,39.7,41.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,person,rural + urban,all,5.3,39.6,41.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,person,urban,15 years and above,6.5,47.4,50.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,person,urban,15 years and above,6.7,47.5,50.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,person,urban,15 years and above,6.7,46.8,50.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,person,urban,15 years and above,7.2,47.0,50.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,person,urban,15 years and above,7.1,46.8,50.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,person,urban,15 years and above,6.9,46.9,50.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,person,urban,15 years and above,6.5,47.1,50.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,person,urban,15 years and above,7.0,47.0,50.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,person,urban,15 years and above,6.8,47.4,50.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,person,urban,15-29 years,17.2,34.1,41.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,person,urban,15-29 years,18.0,34.2,41.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,person,urban,15-29 years,18.1,33.5,40.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,person,urban,15-29 years,19.0,33.4,41.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,person,urban,15-29 years,18.8,33.1,40.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,person,urban,15-29 years,17.9,33.5,40.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,person,urban,15-29 years,17.8,33.6,40.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,person,urban,15-29 years,18.4,33.8,41.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,person,urban,15-29 years,18.5,34.1,41.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,April,4,All India,person,urban,all,6.5,37.3,39.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,August,8,All India,person,urban,all,6.7,37.7,40.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,December,12,All India,person,urban,all,6.7,37.1,39.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,July,7,All India,person,urban,all,7.2,37.2,40.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,June,6,All India,person,urban,all,7.1,37.0,39.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,May,5,All India,person,urban,all,6.9,36.9,39.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,November,11,All India,person,urban,all,6.5,37.5,40.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,October,10,All India,person,urban,all,7.0,37.3,40.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2025-26,2025,September,9,All India,person,urban,all,6.8,37.7,40.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,female,rural,15 years and above,4.0,38.4,40.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,female,rural,15 years and above,4.3,38.0,39.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,female,rural,15-29 years,14.6,20.5,24.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,female,rural,15-29 years,14.2,20.5,23.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,female,rural,all,4.0,29.0,30.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,female,rural,all,4.3,28.7,30.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,female,rural + urban,15 years and above,5.1,33.4,35.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,female,rural + urban,15 years and above,5.6,33.1,35.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,female,rural + urban,15-29 years,17.6,19.0,23.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,female,rural + urban,15-29 years,17.8,19.1,23.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,female,rural + urban,all,5.1,25.7,27.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,female,rural + urban,all,5.6,25.4,26.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,female,urban,15 years and above,8.7,23.3,25.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,female,urban,15 years and above,9.8,23.0,25.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,female,urban,15-29 years,24.9,15.8,21.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,female,urban,15-29 years,26.4,16.1,21.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,female,urban,all,8.7,18.6,20.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,female,urban,all,9.8,18.4,20.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,male,rural,15 years and above,4.2,75.4,78.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,male,rural,15 years and above,4.1,75.7,79.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,male,rural,15-29 years,12.5,54.1,61.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,male,rural,15-29 years,12.3,54.4,62.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,male,rural,all,4.3,54.9,57.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,male,rural,all,4.1,55.0,57.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,male,rural + urban,15 years and above,4.8,73.8,77.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,male,rural + urban,15 years and above,4.8,73.9,77.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,male,rural + urban,15-29 years,13.7,52.8,61.2,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,male,rural + urban,15-29 years,13.6,53.0,61.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,male,rural + urban,all,4.8,55.0,57.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,male,rural + urban,all,4.8,55.1,57.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,male,urban,15 years and above,5.9,70.7,75.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,male,urban,15 years and above,6.0,70.5,75.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,male,urban,15-29 years,16.1,50.3,60.0,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,male,urban,15-29 years,16.0,50.2,59.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,male,urban,all,5.9,55.2,58.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,male,urban,all,6.0,55.1,58.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,person,rural,15 years and above,4.2,56.3,58.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,person,rural,15 years and above,4.2,56.2,58.7,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,person,rural,15-29 years,13.1,37.0,42.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,person,rural,15-29 years,12.8,37.1,42.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,person,rural,all,4.2,41.7,43.5,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,person,rural,all,4.2,41.6,43.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,person,rural + urban,15 years and above,4.9,53.2,55.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,person,rural + urban,15 years and above,5.0,53.1,55.9,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,person,rural + urban,15-29 years,14.8,35.9,42.1,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,person,rural + urban,15-29 years,14.7,36.0,42.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,person,rural + urban,all,4.9,40.3,42.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,person,rural + urban,all,5.0,40.1,42.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,person,urban,15 years and above,6.6,47.0,50.4,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,person,urban,15 years and above,7.0,46.8,50.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,person,urban,15-29 years,18.3,33.7,41.3,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,person,urban,15-29 years,18.6,33.9,41.6,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,February,2,All India,person,urban,all,6.6,37.2,39.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
+2026-27,2026,January,1,All India,person,urban,all,7.0,37.0,39.8,percent,2026-03-16,2026-03-17,https://esankhyiki.mospi.gov.in/macroindicators?product=plfs&tab=table
